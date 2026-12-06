@@ -36,6 +36,17 @@ SELECT
     ROUND(AVG(SALARY), 2) AS media_salarial
 FROM hr.EMPLOYEES;
 
+-- Verificando a quantide de de colaboradores por departamento:
+
+SELECT
+  COUNT(EMPLOYEE_ID) AS QUANT_COLAB,
+  DEPARTMENT_NAME
+FROM HR.EMPLOYEES
+LEFT JOIN HR.DEPARTMENTS
+  ON EMPLOYEES.DEPARTMENT_ID = DEPARTMENTS.DEPARTMENT_ID
+GROUP BY DEPARTMENT_NAME
+ORDER BY  QUANT_COLAB DESC;
+
 -- Consultas realizadas para extração de dados:
 
 --## Query 1 — Salário por Departamento e Cargo:
