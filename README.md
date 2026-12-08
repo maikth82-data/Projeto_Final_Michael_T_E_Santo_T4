@@ -3,7 +3,7 @@
 
 **Aluno:** Michael Thomazoni do Espirito Santo  **Turma:** Visalização de Dados e Bussiness Inteligence T4
 
-# OBJETIVOS 
+## OBJETIVOS 
 
 Neste projeto o obejtivo e organizar a e analisar dados e transformá-los em analises que gerem insgihts, para entender as seguintes situações:
 
@@ -11,7 +11,7 @@ Neste projeto o obejtivo e organizar a e analisar dados e transformá-los em ana
 2. Mapear a distribuição geográfica dos funcionários e os padrões de remuneração por região, país e cidade.
 
 
-# BASE DE DADOS 
+## BASE DE DADOS 
 
 |TABELA | O QUE GUARDA | FATO OU DIMENSÃO |
 |---| ---|---|
@@ -23,7 +23,7 @@ Neste projeto o obejtivo e organizar a e analisar dados e transformá-los em ana
 |**HR.REGIONS**| macro-regiões geográficas|DIMENSÃO|
 |**HR.JOB_HISTORY**| Registros históricos de alterações de cargo e departamento ao longo do tempo|FATO|
 
-# PROBLEMA A SER RESOLVIDO:
+## PROBLEMA A SER RESOLVIDO:
 
 A equipe de análise foi chamada para estudar os dados de RH da empresa, com foco em funcionários, cargos, departamentos, 
 salários e distribuição geográfica. O objetivo é entender melhor a distribuição dos salários, 
@@ -35,11 +35,11 @@ a relação entre cargos e departamentos e os padrões de remuneração por regi
 
 A equipe de RH precisa das seguintes informações:
 
-# Query 1 — Salário por Departamento e Cargo: 
+## Query 1 — Salário por Departamento e Cargo: 
 Objetivo: analisar a distribuição de salários por departamento e cargo. 
 Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS e JOBS.
 
-# Query 2 — Funcionários por Região (com localização)
+## Query 2 — Funcionários por Região (com localização)
 Objetivo: analisar salários e distribuição geográfica (Cidade, Estado ou País).
 Relacionamento sugerido: EMPLOYEES com LEFT JOIN em DEPARTMENTS, LOCATIONS, COUNTRIES e REGIONS.
 
