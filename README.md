@@ -108,4 +108,4 @@ Em relação aos outliers, foi identificado  **01 salário** acima do limite sup
 Este outlier não pode ser considerado um erro, a remuneração está dentro da faixa salarial para o cargo devia a posição hierarquica do cargo na empresa.
 Na repesentação gráfica é possível observar o outlier em relação aos demais salários:
 
-![alt text](<graficos/query_01_BloxSpot Outlier.png>)
+(<graficos/query_01_BloxSpot Outlier.png>)
